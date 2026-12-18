@@ -1,0 +1,202 @@
+{
+    "mangas" : [
+        {"nom" : "Arrête de me Chauffer, Nagatoro",
+        "nb-tomes-possedes" : 20,
+        "nb-tomes-totaux" : 20},
+
+        {"nom" : "Berserk",
+        "nb-tomes-possedes" : 6,
+        "nb-tomes-totaux" : 43},
+        
+        {"nom" : "Blue Lock",
+        "nb-tomes-possedes" : 36,
+        "nb-tomes-totaux" : 36},
+
+        {"nom" : "Boruto : Naruto Next Generations",
+        "nb-tomes-possedes" : 12,
+        "nb-tomes-totaux" : 20},
+
+        {"nom" : "Bug Ego",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Centuria",
+        "nb-tomes-possedes" : 5,
+        "nb-tomes-totaux" : 5},
+
+        {"nom" : "Chainsaw Man",
+        "nb-tomes-possedes" : 23,
+        "nb-tomes-totaux" : 23},
+
+        {"nom" : "Dandadan",
+        "nb-tomes-possedes" : 19,
+        "nb-tomes-totaux" : 24},
+
+        {"nom" : "Deadpool Samurai",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "Deadpool Samurai",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "Death Note Short Stories",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Demon Slayer",
+        "nb-tomes-possedes" : 23,
+        "nb-tomes-totaux" : 23},
+
+        {"nom" : "Demon Slayer - School Days",
+        "nb-tomes-possedes" : 6,
+        "nb-tomes-totaux" : 6},
+
+        {"nom" : "Demon Slayer : Spin-off",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},  
+        
+        {"nom" : "Dragon Ball",
+        "nb-tomes-possedes" : 3,
+        "nb-tomes-totaux" : 42}, 
+
+        {"nom" : "Entre nos main",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Fabula Fantasia",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Four Knight of The Apocalypse",
+        "nb-tomes-possedes" : 22,
+        "nb-tomes-totaux" : 22},
+
+        {"nom" : "Gachiakuta",
+        "nb-tomes-possedes" : 18,
+        "nb-tomes-totaux" : 18},
+
+        {"nom" : "Instinct",
+        "nb-tomes-possedes" : 3,
+        "nb-tomes-totaux" : 3},
+
+        {"nom" : "Jujutsu Kaisen",
+        "nb-tomes-possedes" : 30,
+        "nb-tomes-totaux" : 30},
+
+        {"nom" : "Jujutsu Kaisen - L'école d'exorcisme de Tokyo",
+        "nb-tomes-possedes" : 30,
+        "nb-tomes-totaux" : 30},
+
+        {"nom" : "Jujutsu Kaisen Modulo",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "Kagurabachi",
+        "nb-tomes-possedes" : 11,
+        "nb-tomes-totaux" : 11},
+
+        {"nom" : "Kaiju n°8",
+        "nb-tomes-possedes" : 16,
+        "nb-tomes-totaux" : 16},
+
+        {"nom" : "Kindergarten Wars",
+        "nb-tomes-possedes" : 16,
+        "nb-tomes-totaux" : 16},
+
+        {"nom" : "L'Attaque des Titans",
+        "nb-tomes-possedes" : 34,
+        "nb-tomes-totaux" : 34},
+
+        {"nom" : "L'Attaque des Titans - Lost Girls",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "L'Attaque des Titans : Birth of Livaï",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "Level Up Disaster - Divine Power",
+        "nb-tomes-possedes" : 5,
+        "nb-tomes-totaux" : 5},
+
+        {"nom" : "Love Agency",
+        "nb-tomes-possedes" : 4,
+        "nb-tomes-totaux" : 4},
+
+        {"nom" : "Moi quand je me réincarne en Slime",
+        "nb-tomes-possedes" : 7,
+        "nb-tomes-totaux" : 31},
+
+        {"nom" : "My Hero Academia",
+        "nb-tomes-possedes" : 42,
+        "nb-tomes-totaux" : 42},
+
+        {"nom" : "Naruto",
+        "nb-tomes-possedes" : 15,
+        "nb-tomes-totaux" : 72},
+
+        {"nom" : "One Piece",
+        "nb-tomes-possedes" : 56,
+        "nb-tomes-totaux" : 114},
+
+        {"nom" : "One Piece Episode A",
+        "nb-tomes-possedes" : 2,
+        "nb-tomes-totaux" : 2},
+
+        {"nom" : "Platinum End",
+        "nb-tomes-possedes" : 14,
+        "nb-tomes-totaux" : 14},
+
+        {"nom" : "Radiant",
+        "nb-tomes-possedes" : 20,
+        "nb-tomes-totaux" : 20},
+
+        {"nom" : "Radiant Cyfandir Chronicles",
+        "nb-tomes-possedes" : 20,
+        "nb-tomes-totaux" : 20},
+
+        {"nom" : "Sakamoto Days",
+        "nb-tomes-possedes" : 10,
+        "nb-tomes-totaux" : 23},
+
+        {"nom" : "Sanji's Food Wars",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Solo Leveling (Roman)",
+        "nb-tomes-possedes" : 3,
+        "nb-tomes-totaux" : 5},
+
+        {"nom" : "Solo Leveling (Manhwa)",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 23},
+
+        {"nom" : "Spy x Family",
+        "nb-tomes-possedes" : 17,
+        "nb-tomes-totaux" : 17},
+
+        {"nom" : "Spy x Family : Portrait de Famille",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Supernova",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
+
+        {"nom" : "Tatari",
+        "nb-tomes-possedes" : 9,
+        "nb-tomes-totaux" : 9},
+
+        {"nom" : "Versus",
+        "nb-tomes-possedes" : 7,
+        "nb-tomes-totaux" : 7},
+
+        {"nom" : "Vigilant : My Hero Academia Illegals",
+        "nb-tomes-possedes" : 15,
+        "nb-tomes-totaux" : 15}
+    ],
+
+    "animes" : []
+    
+}
