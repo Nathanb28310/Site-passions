@@ -1,0 +1,20 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(116, 12, 12);
+}
+
+.mangas{
+    display: grid;
+    grid-template-columns: repeat(3, 500px);
+    justify-content: center;
+}
+
+.carte{
+    border-radius: 15px;
+    background-color: white;
+    margin: 20px;
+    padding: 8px;
+}

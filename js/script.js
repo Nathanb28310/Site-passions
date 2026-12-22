@@ -3,9 +3,15 @@ async function main(){
     const contenuUl = document.querySelector("#mangas");
 
     for (const c of contenu) {
-        contenuUl.innerHTML += `<li>${c.nom}</li>`
-        contenuUl.innerHTML += `<ul><li>Nombre de tomes possédés : ${c["nb-tomes-possedes"]}</li></ul>`
-        contenuUl.innerHTML += `<ul><li>Nombre de tomes totaux  : ${c["nb-tomes-totaux"]}</li></ul>`
+        contenuUl.innerHTML += `
+    <article class="carte">
+      <h2 class="nom-manga">${c.nom}</h3>
+      <ul>
+        <li>Nombre de tomes possédés : ${c["nb-tomes-possedes"]}</li>
+        <li>Nombre de tomes totaux : ${c["nb-tomes-totaux"]}</li>
+      </ul>
+    </article>
+`;
     }
 }
 
