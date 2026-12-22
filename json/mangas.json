@@ -163,13 +163,13 @@
         "nb-tomes-possedes" : 1,
         "nb-tomes-totaux" : 1},
 
-        {"nom" : "Solo Leveling (Roman)",
-        "nb-tomes-possedes" : 3,
-        "nb-tomes-totaux" : 5},
-
         {"nom" : "Solo Leveling (Manhwa)",
         "nb-tomes-possedes" : 1,
         "nb-tomes-totaux" : 23},
+
+        {"nom" : "Solo Leveling (Roman)",
+        "nb-tomes-possedes" : 3,
+        "nb-tomes-totaux" : 5},
 
         {"nom" : "Spy x Family",
         "nb-tomes-possedes" : 17,
