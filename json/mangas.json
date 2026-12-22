@@ -1,5 +1,4 @@
-{
-    "mangas" : [
+[
         {"nom" : "Arrête de me Chauffer, Nagatoro",
         "nb-tomes-possedes" : 20,
         "nb-tomes-totaux" : 20},
@@ -36,9 +35,9 @@
         "nb-tomes-possedes" : 2,
         "nb-tomes-totaux" : 2},
 
-        {"nom" : "Deadpool Samurai",
-        "nb-tomes-possedes" : 2,
-        "nb-tomes-totaux" : 2},
+        {"nom" : "Deadpool Samurai - Saison 2",
+        "nb-tomes-possedes" : 1,
+        "nb-tomes-totaux" : 1},
 
         {"nom" : "Death Note Short Stories",
         "nb-tomes-possedes" : 1,
@@ -195,96 +194,4 @@
         {"nom" : "Vigilant : My Hero Academia Illegals",
         "nb-tomes-possedes" : 15,
         "nb-tomes-totaux" : 15}
-    ],
-
-    "animes" : [
-        {"nom" : "Beyblade Burst",
-        "nb-episode-regardes" : 205,
-        "nb-episode-totaux" : 309},
-
-        {"nom" : "Cyberpunk: Edgerunners",
-        "nb-episode-regardes" : 20,
-        "nb-episode-totaux" : 20},
-
-        {"nom" : "Death Note",
-        "nb-episode-regardes" : 37,
-        "nb-episode-totaux" : 37},
-
-        {"nom" : "Demon Slayer, Kimetsu no Yaiba - Le film La Forteresse infinie",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "Duolingo: The Final Test",
-        "nb-episode-regardes" : 5,
-        "nb-episode-totaux" : 5},
-
-        {"nom" : "Duolingo: The Final Test",
-        "nb-episode-regardes" : 5,
-        "nb-episode-totaux" : 5},
-
-        {"nom" : "L'Attaque des titans : La dernière attaque",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "Le Voyage de Chihiro",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "My Hero Academia",
-        "nb-episode-regardes" : 88,
-        "nb-episode-totaux" : 170},
-
-        {"nom" : "My Hero Academia : You’re Next",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "Solo Leveling",
-        "nb-episode-regardes" : 25,
-        "nb-episode-totaux" : 25},
-
-        {"nom" : "SPY x FAMILY CODE : White",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "Suicide Squad Isekai",
-        "nb-episode-regardes" : 10,
-        "nb-episode-totaux" : 10},
-
-        {"nom" : "Sword Art Online",
-        "nb-episode-regardes" : 96,
-        "nb-episode-totaux" : 96},
-
-        {"nom" : "The Seven Deadly Sins",
-        "nb-episode-regardes" : 96,
-        "nb-episode-totaux" : 96},
-
-        {"nom" : "The Seven Deadly Sins : Cursed by Light",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-        
-        {"nom" : "The Seven Deadly Sins : Grudge of Edinburgh Part 1",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "The Seven Deadly Sins : Grudge of Edinburgh Part 2",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "The Seven Deadly Sins: Prisoners of the Sky",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1},
-
-        {"nom" : "TO BE HERO X",
-        "nb-episode-regardes" : 24,
-        "nb-episode-totaux" : 24},
-
-        {"nom" : "Yo-kai Watch",
-        "nb-episode-regardes" : 214,
-        "nb-episode-totaux" : 214},
-
-        {"nom" : "Yo-kai Watch : Le Film",
-        "nb-episode-regardes" : 1,
-        "nb-episode-totaux" : 1}
-    ]
-    
-}
+]
