@@ -12,10 +12,9 @@ async function main(){
     <article class="carte">
       <h2 class="nom-manga">${nom}</h3>
       <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
-      <ul>
-        <li>Nombre de tomes possédés : ${valeur["nb-tomes-possedes"]}</li>
-        <li>Nombre de tomes totaux : ${valeur["nb-tomes-totaux"]}</li>
-      </ul>
+      <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-tomes-possedes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-tomes-totaux"]}>
+        <div class="avancement-barre" style="--actuel: ${valeur["nb-tomes-possedes"]}; --total: ${valeur["nb-tomes-totaux"]}"></div>
+        <span class="avancement-texte">${valeur["nb-tomes-possedes"]}/${valeur["nb-tomes-totaux"]} tome(s)</span></div>
     </article>
 `;
     }
