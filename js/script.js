@@ -32,16 +32,16 @@ mangas_grid.addEventListener("click", (event) => {
   const carte = event.target.closest(".carte");
   if (!carte) return; 
 
+  console.log(contenu)
   const nom_manga = carte.querySelector("h2").textContent;
-  const img_manga = carte.querySelector("img");
 
-  
+
   boite_dialog.showModal();
   boite_dialog.querySelector("h2").textContent = nom_manga
-  boite_dialog.querySelector("img").src = img_manga.src
-  boite_dialog.querySelector("img").alt = img_manga.alt
+  boite_dialog.querySelector("img").src = contenu[nom_manga]["img"]
+  boite_dialog.querySelector("img").alt = "photo du mangas : " + nom_manga
   boite_dialog.querySelector("img").width = 150;
-  boite_dialog.getElementsByClassName(".resume")
+  boite_dialog.querySelector(".resume").textContent = contenu[nom_manga]["resume"];
 
 
 });
