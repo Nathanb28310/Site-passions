@@ -1,19 +1,20 @@
+let contenu = [];
 const mangas_grid = document.querySelector("#mangas");
 const boite_dialog = document.querySelector("#dialog");
 const btn_fermer_dialog = document.querySelector("#close-dialog");
 
 async function main(){
-    const contenu = await getdata_mangas();
+    contenu = await getdata_mangas();
     const contenuDiv = document.querySelector("#mangas");
 
-    for (const c of contenu) {
+    for (const [nom, valeur] of Object.entries(contenu)) {
         contenuDiv.innerHTML += `
     <article class="carte">
-      <h2 class="nom-manga">${c.nom}</h3>
-      <img src="${c.img}" alt="photo du mangas : ${c.nom}" width = "200px">
+      <h2 class="nom-manga">${nom}</h3>
+      <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
       <ul>
-        <li>Nombre de tomes possédés : ${c["nb-tomes-possedes"]}</li>
-        <li>Nombre de tomes totaux : ${c["nb-tomes-totaux"]}</li>
+        <li>Nombre de tomes possédés : ${valeur["nb-tomes-possedes"]}</li>
+        <li>Nombre de tomes totaux : ${valeur["nb-tomes-totaux"]}</li>
       </ul>
     </article>
 `;
@@ -32,8 +33,17 @@ mangas_grid.addEventListener("click", (event) => {
   if (!carte) return; 
 
   const nom_manga = carte.querySelector("h2").textContent;
-  boite_dialog.show();
-  boite_dialog.querySelector("p").textContent = nom_manga
+  const img_manga = carte.querySelector("img");
+
+  
+  boite_dialog.showModal();
+  boite_dialog.querySelector("h2").textContent = nom_manga
+  boite_dialog.querySelector("img").src = img_manga.src
+  boite_dialog.querySelector("img").alt = img_manga.alt
+  boite_dialog.querySelector("img").width = 150;
+  boite_dialog.getElementsByClassName(".resume")
+
+
 });
 
 btn_fermer_dialog.addEventListener("click", () => {
