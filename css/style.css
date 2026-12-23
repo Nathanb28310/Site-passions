@@ -8,7 +8,7 @@ body{
 
 .mangas{
     display: grid;
-    grid-template-columns: repeat(3, 500px);
+    grid-template-columns: repeat(auto-fit, minmax(240px, 500px));
     justify-content: center;
 }
 
