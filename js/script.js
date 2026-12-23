@@ -1,3 +1,7 @@
+const mangas_grid = document.querySelector("#mangas");
+const boite_dialog = document.querySelector("#dialog");
+const btn_fermer_dialog = document.querySelector("#close-dialog");
+
 async function main(){
     const contenu = await getdata_mangas();
     const contenuDiv = document.querySelector("#mangas");
@@ -21,6 +25,19 @@ async function getdata_mangas() {
     const data = await res.json();
 
     return data;
-}
+};
+
+mangas_grid.addEventListener("click", (event) => {
+  const carte = event.target.closest(".carte");
+  if (!carte) return; 
+
+  const nom_manga = carte.querySelector("h2").textContent;
+  boite_dialog.show();
+  boite_dialog.querySelector("p").textContent = nom_manga
+});
+
+btn_fermer_dialog.addEventListener("click", () => {
+    boite_dialog.close();
+});
 
 main();
