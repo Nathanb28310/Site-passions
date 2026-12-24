@@ -3,7 +3,7 @@ const mangas_grid = document.querySelector("#mangas");
 const boite_dialog = document.querySelector("#dialog");
 const btn_fermer_dialog = document.querySelector("#close-dialog");
 
-async function main(){
+async function main() {
     contenu = await getdata_mangas();
     const contenuDiv = document.querySelector("#mangas");
 
@@ -28,19 +28,19 @@ async function getdata_mangas() {
 };
 
 mangas_grid.addEventListener("click", (event) => {
-  const carte = event.target.closest(".carte");
-  if (!carte) return; 
+    const carte = event.target.closest(".carte");
+    if (!carte) return;
 
-  console.log(contenu)
-  const nom_manga = carte.querySelector("h2").textContent;
+    console.log(contenu)
+    const nom_manga = carte.querySelector("h2").textContent;
 
 
-  boite_dialog.showModal();
-  boite_dialog.querySelector("h2").textContent = nom_manga
-  boite_dialog.querySelector("img").src = contenu[nom_manga]["img"]
-  boite_dialog.querySelector("img").alt = "photo du mangas : " + nom_manga
-  boite_dialog.querySelector("img").width = 150;
-  boite_dialog.querySelector(".resume").textContent = contenu[nom_manga]["resume"];
+    boite_dialog.showModal();
+    boite_dialog.querySelector("h2").textContent = nom_manga
+    boite_dialog.querySelector("img").src = contenu[nom_manga]["img"]
+    boite_dialog.querySelector("img").alt = "photo du mangas : " + nom_manga
+    boite_dialog.querySelector("img").width = 150;
+    boite_dialog.querySelector(".resume").textContent = contenu[nom_manga]["resume"];
 
 
 });
