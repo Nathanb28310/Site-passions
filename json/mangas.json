@@ -112,7 +112,8 @@
     "nb-tomes-possedes": 22,
     "nb-tomes-totaux": 22,
     "resume": "Percival vit seul avec son grand-père Bargis, au sommet d'une haute montagne nommée le «Doigt de Dieu». Il y mène une vie heureuse, préservé du monde extérieur. Mais le jour de ses 16 ans, son destin bascule : un mystérieux guerrier à l'armure rouge s'en prend violemment à lui et à son grand-père. En effet, ce chevalier sacré de Camelot est chargé d'éliminer quiconque s'apparenterait aux «Four Knights of the Apocalypse», un groupe de cavaliers qui, d'après la prophétie, apparaîtra pour renverser le roi Arthur… Laissé pour mort, Percival survit à ses blessures et décide de partir en quête de vengeance, et d'aventures !",
-    "img": "./img/mangas/FKOA.jpg"
+    "img": "./img/mangas/FKOA.jpg",
+    "pastille" : ["Premier manga !", "premier-manga"]
   },
   "Gachiakuta": {
     "nb-tomes-possedes": 18,
@@ -287,7 +288,8 @@
     "nb-tomes-possedes": 9,
     "nb-tomes-totaux": 9,
     "resume": "Tatari, le chat yokai vengeur ! Jadis, dans l'ancienne capitale de Kyoto, vivait Tatari, un grand yokai chat métamorphe qui terrorisait la population. Mille ans plus tard, c'est en simple chat de gouttière qu'il vit non loin de chez Takeru et sa petite sœur Yuki. Ils s'entendent à merveille et, malgré leur pauvreté, mènent une existence heureuse dans un appartement miteux. Jusqu'au jour où Takeru est froidement éliminé… Tatari décide alors de prendre la place du garçon pour tenter de découvrir l'identité des assassins !",
-    "img": "./img/mangas/Tatari.png"
+    "img": "./img/mangas/Tatari.png",
+    "pastille" : ["Belle découverte !", "belle-decouverte"]
   },
   "Versus": {
     "nb-tomes-possedes": 7,
