@@ -13,7 +13,7 @@ body {
     background-color: rgb(116, 12, 12);
 }
 
-.mangas {
+.animes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 500px));
     justify-content: center;
@@ -71,7 +71,7 @@ h1 {
 
 .belle-decouverte{
     .pastille{
-        background-color: skyblue;
+        background-color: #87ceeb;
     }
 }
 
@@ -86,11 +86,11 @@ h1 {
 }
 
 .belle-decouverte:hover{
-    background-color: skyblue;
+    background-color: #87ceeb;
     color: var(--black);
 }
 
-.nom-manga,
+.nom-animes,
 h1 {
     text-align: center;
 }
@@ -109,7 +109,7 @@ h1 {
 
 h1::before,
 h1::after {
-    content: "📕";
+    content: "🎬";
 }
 
 .avancement {
