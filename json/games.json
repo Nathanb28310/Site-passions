@@ -1,0 +1,88 @@
+{
+  "1-2-Switch":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "img" : "./img/games/Apex_Legends.jpg"
+  },
+  "Among Us":{
+    "Status" : "En Cours",
+    "Plateforme": "Mobile",
+    "img" : "./img/games/Among_Us.jpg"
+  },
+  "Arknights: Endfield":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "img" : "./img/games/Arknights_Endfield.jpg"
+  },
+  "Assassin's Creed":{
+    "Status" : "Terminé",
+    "Plateforme": "PS3",
+    "img" : "./img/games/Assassin's_Creed.jpg"
+  },
+  "Assassin's Creed II":{
+    "Status" : "En Cours",
+    "Plateforme": "PS3",
+    "img" : "./img/games/Assassin's_Creed_2.jpg"
+  },
+  "Borderlands":{
+    "Status" : "En Cours",
+    "Plateforme": "PS3",
+    "img" : "./img/games/Borderlands.jpg"
+  },
+  "Call of Duty: Mobile":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "img" : "./img/games/COD_Mobile.jpg"
+  },
+  "Call of Duty: Warzone":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "img" : "./img/games/Warzone.jpg"
+  },
+  "Clair Obscur: Expedition 33":{
+    "Status" : "Terminé",
+    "Plateforme": "PS5",
+    "img" : "./img/games/E33.jpg"
+  },
+  "Clash Mini":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "img" : "./img/games/Clash_Mini.jpg"
+  },
+  "Clash of Clans":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "img" : "./img/games/Clash_Of_Clans.jpg"
+  },
+  "Clash Royale":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "img" : "./img/games/Clash_Royale.jpg"
+  },
+  "Cuphead & The Delicious Last Course":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "img" : "./img/games/Cuphead.jpg"
+  },
+  "Dark Souls: Remastered":{
+    "Status" : "Terminé",
+    "Plateforme": "PS4",
+    "img" : "./img/games/Dark_Souls_Remastered.jpg"
+  },
+  "Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "img" : "./img/games/Demon_Slayer.jpg"
+  },
+  "Disney Infinity":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "img" : "./img/games/Disney_Infinity.jpg"
+},
+ "Disney Speedstorm":{
+    "Status" : "Terminé",
+    "Plateforme": "PC",
+    "img" : "./img/games/Disney_Speedstorm.jpg"
+}
+
+}
