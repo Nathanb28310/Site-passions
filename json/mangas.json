@@ -42,10 +42,16 @@
     "img": "./img/mangas/Chainsaw_Man.jpg"
   },
   "Dandadan": {
-    "nb-tomes-possedes": 19,
+    "nb-tomes-possedes": 22,
     "nb-tomes-totaux": 24,
     "resume": "Momo Ayase et Ken Takakura sont tous deux lycéens. Tandis que la première croit aux fantômes, le second est fasciné par les extraterrestres. Évidemment, chacun se moque des croyances de l’autre. Incapables de se convaincre, ils se lancent un défi pour savoir lequel des deux a raison. Momo se retrouve dans un hôpital où des créatures de l’espace sont censées se trouver et Ken dans un tunnel hanté. C’est le début d’une romance survoltée où l’occulte, le paranormal et le surnaturel se bousculent dans un chaos haletant !",
     "img": "./img/mangas/Dandadan.jpg"
+  },
+    "Dark Souls Redemption": {
+    "nb-tomes-possedes": 3,
+    "nb-tomes-totaux": 3,
+    "resume": "La malédiction d'un fils, le destin d'une mère. Les cendres mourantes d'un feu de camp éclairent un monde dévasté. Une femme, ramenée à la vie par une mystérieuse marque, émerge d'un profond sommeil sans aucun souvenir de son passé. Dans cet univers méconnaissable, elle est poursuivie sans relâche par la redoutable Guilde des gardiens d'écailles. Cependant, elle se voit offrir un salut inattendu par un individu imposant qui garde farouchement le secret de son propre passé… Préparez-vous à affronter les âmes solitaires et à embrasser les ténèbres une fois de plus, dans cette histoire originale et inédite de Dark Souls.",
+    "img": "./img/mangas/Dark_Souls.jpg"
   },
   "Deadpool Samurai": {
     "nb-tomes-possedes": 2,
@@ -204,7 +210,7 @@
     "img": "./img/mangas/Naruto.jpg"
   },
   "One Piece": {
-    "nb-tomes-possedes": 56,
+    "nb-tomes-possedes": 59,
     "nb-tomes-totaux": 114,
     "resume": "Nous sommes à l'ère des pirates. Luffy, un garçon espiègle, rêve de devenir le roi des pirates en trouvant le \"One Piece\", un fabuleux trésor. Par mégarde, Luffy a avalé un jour un fruit démoniaque qui l'a transformé en homme caoutchouc. Depuis, il est capable de contorsionner son corps élastique dans tous les sens, mais il a perdu la faculté de nager. Avec l'aide de ses précieux amis, dont le fidèle Shanks, il va devoir affronter de redoutables pirates dans des aventures toujours plus rocambolesques.",
     "img": "./img/mangas/One_Piece.jpg"
