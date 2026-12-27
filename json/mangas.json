@@ -75,7 +75,8 @@
     "nb-tomes-possedes": 23,
     "nb-tomes-totaux": 23,
     "resume": "Début du XXe siecle au Japon, un petit marchand de charbon nommé Tanjiro vit une vie sans histoire dans les montagnes. Jusqu’au jour tragique où, après une courte absence, il retrouve son village et sa famille massacrés par un ogre ! La seule survivante de cette tragédie est sa jeune sœur Nezuko. Hélas, au contact de la bête, celle-ci s’est à son tour métamorphosée en monstre... Afin de renverser le processus et de venger sa famille, Tanjiro décide de partir en quête de vérité. Pour le jeune héros et sa sœur, c’est une longue aventure de sang et d’acier qui commence !",
-    "img": "./img/mangas/Demon_Slayer.jpg"
+    "img": "./img/mangas/Demon_Slayer.jpg",
+    "pastille" : ["Top 2", "top2"]
   },
   "Demon Slayer - School Days": {
     "nb-tomes-possedes": 6,
@@ -117,7 +118,8 @@
     "nb-tomes-possedes": 18,
     "nb-tomes-totaux": 18,
     "resume": "Rudo est un membre de la peuplade qui a vécu toute sa vie dans le bidonville où sont parqués les descendants de criminels. Marginalisé et méprisé par les siens, il passe son temps à s'infiltrer dans les décharges pour récupérer des déchets encore utilisables et les revendre. Mais un jour, il est accusé à tort du meurtre de son père adoptif et est jeté dans l'abîme où sont envoyées toutes les ordures de la société. Plongé de force dans ce monde cruel et terrifiant, Rudo jure de se venger de tous ceux qui l'ont condamné sans l'ombre d'un remord. Seulement, pour survivre dans cette décharge hostile, il devra apprendre à maîtriser l'étrange pouvoir qui sommeille dans ses gants...",
-    "img": "./img/mangas/Gachiakuta.jpg"
+    "img": "./img/mangas/Gachiakuta.jpg",
+    "pastille" : ["Top 1", "top1"]
   },
   "Instinct": {
     "nb-tomes-possedes": 3,

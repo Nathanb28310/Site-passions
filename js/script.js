@@ -8,25 +8,16 @@ async function main() {
     const contenuDiv = document.querySelector("#mangas");
 
     for (const [nom, valeur] of Object.entries(contenu)) {
-        if (nom == "Gachiakuta") {
+        if ("pastille" in valeur) {
         contenuDiv.innerHTML += `
-            <article class="carte top1">
+            <article class="carte ${valeur["pastille"][1]}">
             <h2 class="nom-manga">${nom}</h2>
             <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
+            <span class="pastille">${valeur["pastille"][0]}</span>
             <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-tomes-possedes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-tomes-totaux"]}>
             <div class="avancement-barre" style="--actuel: ${valeur["nb-tomes-possedes"]}; --total: ${valeur["nb-tomes-totaux"]}"></div>
             <span class="avancement-texte">${valeur["nb-tomes-possedes"]}/${valeur["nb-tomes-totaux"]} tome(s)</span></div>
             </article>`;  
-        }
-        else if (nom == "Demon Slayer"){
-        contenuDiv.innerHTML += `
-            <article class="carte top2">
-            <h2 class="nom-manga">${nom}</h2>
-            <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
-            <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-tomes-possedes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-tomes-totaux"]}>
-            <div class="avancement-barre" style="--actuel: ${valeur["nb-tomes-possedes"]}; --total: ${valeur["nb-tomes-totaux"]}"></div>
-            <span class="avancement-texte">${valeur["nb-tomes-possedes"]}/${valeur["nb-tomes-totaux"]} tome(s)</span></div>
-            </article>`; 
         }
         else{
             contenuDiv.innerHTML += `

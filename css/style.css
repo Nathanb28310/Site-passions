@@ -1,6 +1,8 @@
 :root{
     --white : #ffffff;
-    --black : #000000
+    --black : #000000;
+    --gold : #ffd700;
+    --silver : #c0c0c0;
 }
 
 * {
@@ -15,6 +17,11 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 500px));
     justify-content: center;
+}
+
+.carte{
+    position: relative;
+    border: 2px solid var(--black);
 }
 
 .carte,
@@ -32,15 +39,42 @@ h1 {
     transition: all 0.2s ease;
     background-color: #ff0000;
     color: var(--white);
+    .pastille{
+    transform: scale(1.2);
+    transition: all 0.2s ease-out;
+}
+}
+
+.pastille{
+        position: absolute;
+        border-radius: 999px;
+        border : 2px solid var(--black);
+        font-size: 20px;
+        padding: 10px;
+        top: -10px;
+        right: -10px;
+        box-shadow: var(--black) 10px 5px 20px;;
+    }
+
+.top1{
+    .pastille{
+        background-color: var(--gold);
+    }
+}
+
+.top2{
+    .pastille{
+        background-color: var(--silver);
+    }
 }
 
 .top1:hover{
-    background-color: #ffd700;
+    background-color: var(--gold);
     color: var(--black);
 }
 
 .top2:hover{
-    background-color: #c0c0c0;
+    background-color: var(--silver);
     color: var(--black);
 }
 
