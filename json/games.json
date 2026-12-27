@@ -2,87 +2,199 @@
   "1-2-Switch":{
     "Status" : "Terminé",
     "Plateforme": "Nintendo Switch",
-    "img" : "./img/games/Apex_Legends.jpg"
+    "Note": 3,
+    "img" : "./img/games/1_2_Switch.jpg"
   },
   "Among Us":{
     "Status" : "En Cours",
     "Plateforme": "Mobile",
+    "Note": 5,
     "img" : "./img/games/Among_Us.jpg"
+  },
+  "Apex Legends":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Apex_Legends.jpg"
   },
   "Arknights: Endfield":{
     "Status" : "Abandonné",
     "Plateforme": "PC",
+    "Note": null,
     "img" : "./img/games/Arknights_Endfield.jpg"
   },
   "Assassin's Creed":{
     "Status" : "Terminé",
     "Plateforme": "PS3",
+    "Note": 3.5,
     "img" : "./img/games/Assassin's_Creed.jpg"
   },
   "Assassin's Creed II":{
     "Status" : "En Cours",
     "Plateforme": "PS3",
+    "Note": null,
     "img" : "./img/games/Assassin's_Creed_2.jpg"
   },
   "Borderlands":{
     "Status" : "En Cours",
     "Plateforme": "PS3",
+    "Note": null,
     "img" : "./img/games/Borderlands.jpg"
   },
   "Call of Duty: Mobile":{
     "Status" : "Abandonné",
     "Plateforme": "Mobile",
+    "Note": 4,
     "img" : "./img/games/COD_Mobile.jpg"
   },
   "Call of Duty: Warzone":{
     "Status" : "Abandonné",
     "Plateforme": "PC",
+    "Note": 4.5,
     "img" : "./img/games/Warzone.jpg"
   },
   "Clair Obscur: Expedition 33":{
     "Status" : "Terminé",
     "Plateforme": "PS5",
+    "Note": 5,
     "img" : "./img/games/E33.jpg"
   },
   "Clash Mini":{
     "Status" : "Abandonné",
     "Plateforme": "Mobile",
+    "Note": 4,
     "img" : "./img/games/Clash_Mini.jpg"
   },
   "Clash of Clans":{
     "Status" : "Abandonné",
     "Plateforme": "Mobile",
+    "Note": 3,
     "img" : "./img/games/Clash_Of_Clans.jpg"
   },
   "Clash Royale":{
     "Status" : "Abandonné",
     "Plateforme": "Mobile",
+    "Note": 4,
     "img" : "./img/games/Clash_Royale.jpg"
   },
   "Cuphead & The Delicious Last Course":{
     "Status" : "Terminé",
     "Plateforme": "Nintendo Switch",
+    "Note": 5,
     "img" : "./img/games/Cuphead.jpg"
   },
   "Dark Souls: Remastered":{
     "Status" : "Terminé",
     "Plateforme": "PS4",
+    "Note": 4,
     "img" : "./img/games/Dark_Souls_Remastered.jpg"
   },
   "Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles":{
     "Status" : "Terminé",
     "Plateforme": "Nintendo Switch",
+    "Note": 5,
     "img" : "./img/games/Demon_Slayer.jpg"
   },
   "Disney Infinity":{
     "Status" : "Terminé",
     "Plateforme": "Wii U",
+    "Note": 4,
     "img" : "./img/games/Disney_Infinity.jpg"
 },
  "Disney Speedstorm":{
     "Status" : "Terminé",
     "Plateforme": "PC",
+    "Note": 4,
     "img" : "./img/games/Disney_Speedstorm.jpg"
+},
+ "Dragon Ball FighterZ":{
+    "Status" : "Abandonné",
+    "Plateforme": "PS4",
+    "Note": 4,
+    "img" : "./img/games/Dragon_Ball_FighterZ.jpg"
+},
+ "Dragon Ball Legends":{
+    "Status" : "Abandonné",
+    "Plateforme": "PS4",
+    "Note": 4,
+    "img" : "./img/games/Dragon_Ball_Legends.jpg"
+},
+ "Dragon Quest XI: Echoes of an Elusive Age":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": null,
+    "img" : "./img/games/Dragon_Quest_XI.jpg"
+},
+"Elden Ring":{
+    "Status" : "Terminé",
+    "Plateforme": "PS4",
+    "Note": 5,
+    "img" : "./img/games/Elden_Ring.jpg"
+},
+"Elden Ring: Shadow of the Erdtree":{
+    "Status" : "Terminé",
+    "Plateforme": "PS4",
+    "Note": 5,
+    "img" : "./img/games/Elden_Ring_DLC.jpg"
+},
+"Escape Academy":{
+    "Status" : "Terminé",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Escape_Academy.jpg"
+},
+"Escape Game Fort Boyard":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2,
+    "img" : "./img/games/Escape_Game_Fort_Boyard.jpg"
+},
+"Everybody 1-2-Switch":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3,
+    "img" : "./img/games/Everybody_1_2_Switch.jpg"
+},
+"The First Berserker: Khazan":{
+    "Status" : "Terminé",
+    "Plateforme": "PS5",
+    "Note": 4,
+    "img" : "./img/games/Khazan.jpg"
+},
+"Five Nights at Freddy's":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3.5,
+    "img" : "./img/games/FNAF.jpg"
+},
+"Fort Boyard":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2,
+    "img" : "./img/games/Fort_Boyard.jpg"
+},
+"Fortnite":{
+    "Status" : "Terminé",
+    "Plateforme": "PC",
+    "Note": 5,
+    "img" : "./img/games/Fortnite.jpg"
+},
+"Freddy Fazbear's Pizzeria Simulator":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Freddy_Fazbear's_Pizzeria_Simulator.jpg"
+},
+"F-Zero 99":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/FZero_99.jpg"
+},
+"Game & Wario":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4.5,
+    "img" : "./img/games/Game_&_Wario.jpg"
 }
-
 }
