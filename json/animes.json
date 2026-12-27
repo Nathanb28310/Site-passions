@@ -24,6 +24,11 @@
         "nb-episode-totaux": 5,
         "img": "./img/animes/Duolingo.webp"
     },
+    "Hunter x Hunter":{
+        "nb-episode-regardes": 37,
+        "nb-episode-totaux": 148,
+        "img": "./img/animes/Hunter_x_Hunter.webp"
+    },
     "L'Attaque des titans : La dernière attaque":{
         "nb-episode-regardes": 1,
         "nb-episode-totaux": 1,
@@ -92,7 +97,8 @@
      "TO BE HERO X":{
         "nb-episode-regardes": 24,
         "nb-episode-totaux": 24,
-        "img": "./img/animes/To_Be_Hero_X.webp"
+        "img": "./img/animes/To_Be_Hero_X.webp",
+        "pastille" : ["Top 1","top1"]
     },
     "Yo-kai Watch":{
         "nb-episode-regardes": 214,
@@ -103,5 +109,10 @@
         "nb-episode-regardes": 1,
         "nb-episode-totaux": 1,
         "img": "./img/animes/Yokai_Watch_Film.jpg"
+    },
+    "Yu-Gi-Oh! Duel Monsters":{
+        "nb-episode-regardes": 128,
+        "nb-episode-totaux": 224,
+        "img": "./img/animes/Yu_Gi_Oh.webp"
     }
 }
