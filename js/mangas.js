@@ -39,7 +39,7 @@ async function main() {
     }
     nb_tomes_manquant = nb_tomes_totaux - nb_tomes;
     const chiffres = document.querySelector("#chiffres-collection");
-    chiffres.textContent = `${nb_series} séries • ${nb_tomes} tomes • ${nb_tomes_manquant} manquants`
+    chiffres.textContent = `${nb_series} séries • ${nb_tomes} tomes • ${nb_tomes_manquant} manquants`;
 }
 
 async function getdata_mangas() {

@@ -1,4 +1,6 @@
 let contenu = [];
+let nb_episode = 0;
+let nb_series = 0;
 const animes_grid = document.querySelector("#animes");
 const boite_dialog = document.querySelector("#dialog");
 const btn_fermer_dialog = document.querySelector("#close-dialog");
@@ -29,8 +31,11 @@ async function main() {
             <span class="avancement-texte">${valeur["nb-episode-regardes"]}/${valeur["nb-episode-totaux"]} épisode(s)</span></div>
             </article>`;  
         }
-        
+        nb_series += 1;
+        nb_episode += valeur["nb-episode-regardes"];
     }
+    const chiffres = document.querySelector("#chiffres-collection");
+    chiffres.textContent = `${nb_series} séries • ${nb_episode} épisodes regardés`;
 }
 
 async function getdata_mangas() {

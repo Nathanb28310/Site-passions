@@ -13,6 +13,39 @@ body {
     background-color: #101022 ;
 }
 
+header{
+    background-color: #40355c;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#menu-header ul {
+    display: flex;
+    text-align: center;
+    list-style: none;
+    justify-content: center;
+    gap: 10px;
+}
+
+#menu-header a {
+    border-radius: 15px;
+    background-color:  #8B5CF6;
+    padding: 8px;
+    box-shadow: grey 10px 5px 20px;
+    text-decoration: none;
+    color: var(--black);
+    font-weight: bold;
+}
+
+#menu-header a:hover {
+    transition: all 0.2s ease;
+    color: #38BDF8;
+}
+
 .animes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 500px));
@@ -24,7 +57,7 @@ body {
 }
 
 .carte,
-h1 {
+h1, #chiffres-collection {
     border-radius: 15px;
     background-color: #8B5CF6;
     margin: 20px;
@@ -95,7 +128,7 @@ img {
     margin: 0 auto;
 }
 
-h1 {
+h1, #chiffres-collection {
     display: block;
     width: fit-content;
     margin: 20px auto;
