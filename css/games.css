@@ -1,0 +1,189 @@
+:root{
+    --white : #ffffff;
+    --black : #000000;
+    --gold : #ffd700;
+    --silver : #c0c0c0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#0B1120;
+    color: #F8FAFC;
+}
+
+header{
+    background-color: #111827;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#menu-header ul {
+    display: flex;
+    text-align: center;
+    list-style: none;
+    justify-content: center;
+    gap: 10px;
+    padding-inline-start: 0;
+}
+
+#menu-header a {
+    border-radius: 15px;
+    background-color: #1E293B;
+    padding: 8px;
+    box-shadow: #CBD5E1 10px 5px 20px;
+    text-decoration: none;
+    color: #F8FAFC;;
+    font-weight: bold;
+}
+
+#menu-header a:hover {
+    transition: all 0.2s ease;
+    color: #22C55E;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 500px));
+    justify-content: center;
+}
+
+.carte{
+    position: relative;
+    border: 2px solid var(--black);
+}
+
+.carte,
+h1, #chiffres-collection{
+    border-radius: 15px;
+    background-color: #1E293B;
+    margin: 20px;
+    padding: 8px;
+    box-shadow: #CBD5E1 10px 5px 20px;
+    text-align: center;
+}
+
+.carte:hover {
+    transform: translateY(-8px);
+    transition: all 0.2s ease;
+    background-color: #22C55E;
+    color: var(--white);
+    .pastille{
+    transform: scale(1.2) rotate(5deg);
+    transition: all 0.2s ease-out;
+}
+}
+
+.pastille{
+        position: absolute;
+        background-color: #ff0000;
+        border-radius: 999px;
+        border : 2px solid var(--black);
+        font-size: 20px;
+        padding: 10px;
+        top: -20px;
+        right: -15px;
+        box-shadow: var(--black) 10px 5px 20px;;
+    }
+
+.top1{
+    .pastille{
+        background-color: var(--gold);
+    }
+}
+
+.top2{
+    .pastille{
+        background-color: var(--silver);
+    }
+}
+
+.belle-decouverte{
+    .pastille{
+        background-color: #87ceeb;
+    }
+}
+
+.top1:hover{
+    background-color: var(--gold);
+    color: var(--black);
+}
+
+.top2:hover{
+    background-color: var(--silver);
+    color: var(--black);
+}
+
+.belle-decouverte:hover{
+    background-color: #87ceeb;
+    color: var(--black);
+}
+
+.nom-manga,
+h1 {
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+h1, #chiffres-collection {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    text-align: center;
+}
+
+h1::before,
+h1::after {
+    content: "🎮";
+}
+
+.avancement {
+    display: flex;
+    position: relative;
+    width: 220px;
+    height: 24px;
+    margin: 15px auto 0;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    border: 1px solid var(--black);
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+
+.avancement-barre {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: calc((var(--actuel) / var(--total)) * 100%);
+    height: 100%;
+    background-color: #dc2626;
+}
+
+.avancement-texte {
+    position: relative;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--black);
+}
+
+dialog[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 15px;
+
+    h2 {
+        text-align: center;
+    }
+}

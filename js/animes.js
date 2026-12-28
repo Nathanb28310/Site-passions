@@ -6,7 +6,7 @@ const boite_dialog = document.querySelector("#dialog");
 const btn_fermer_dialog = document.querySelector("#close-dialog");
 
 async function main() {
-    contenu = await getdata_mangas();
+    contenu = await getdata_animes();
     const contenuDiv = document.querySelector("#animes");
 
     for (const [nom, valeur] of Object.entries(contenu)) {
@@ -25,7 +25,7 @@ async function main() {
             contenuDiv.innerHTML += `
             <article class="carte">
             <h2 class="nom-animes">${nom}</h2>
-            <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
+            <img src="${valeur.img}" alt="photo de l'anime : ${nom}" width = "200px">
             <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-episode-regardes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-episode-totaux"]}>
             <div class="avancement-barre" style="--actuel: ${valeur["nb-episode-regardes"]}; --total: ${valeur["nb-episode-totaux"]}"></div>
             <span class="avancement-texte">${valeur["nb-episode-regardes"]}/${valeur["nb-episode-totaux"]} épisode(s)</span></div>
@@ -38,7 +38,7 @@ async function main() {
     chiffres.textContent = `${nb_series} séries • ${nb_episode} épisodes regardés`;
 }
 
-async function getdata_mangas() {
+async function getdata_animes() {
     const res = await fetch("./json/animes.json");
     const data = await res.json();
 

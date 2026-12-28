@@ -1,0 +1,71 @@
+let contenu = [];
+let nb_jeu = 0;
+const games_grid = document.querySelector("#games");
+const boite_dialog = document.querySelector("#dialog");
+const btn_fermer_dialog = document.querySelector("#close-dialog");
+
+async function main() {
+    contenu = await getdata_games();
+    const contenuDiv = document.querySelector("#games");
+
+    for (const [nom, valeur] of Object.entries(contenu)) {
+        if ("pastille" in valeur) {
+        contenuDiv.innerHTML += `
+            <article class="carte ${valeur["pastille"][1]}">
+            <h2 class="nom-jeu">${nom}</h2>
+            <img src="${valeur.img}" alt="photo du jeu : ${nom}" width = "200px">
+            <span class="pastille">${valeur["pastille"][0]}</span>
+            </article>`;  
+        }
+        if (valeur["Note"] == null) {
+            contenuDiv.innerHTML += `
+            <article class="carte">
+            <h2 class="nom-jeu">${nom}</h2>
+            <img src="${valeur.img}" alt="photo du jeu : ${nom}" width = "200px">
+            <p>Pas de note pour ce jeu</p>
+            </article>`;  
+        }
+        else{
+            contenuDiv.innerHTML += `
+            <article class="carte">
+            <h2 class="nom-jeu">${nom}</h2>
+            <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
+            <p>${valeur.Note}/5 ⭐</p>
+            </article>`;  
+        }
+        nb_jeu += 1;
+    }
+    const chiffres = document.querySelector("#chiffres-collection");
+    chiffres.textContent = `${nb_jeu} jeux`;
+}
+
+async function getdata_games() {
+    const res = await fetch("./json/games.json");
+    const data = await res.json();
+
+    return data;
+};
+
+games_grid.addEventListener("click", (event) => {
+    const carte = event.target.closest(".carte");
+    if (!carte) return;
+
+    console.log(contenu)
+    const nom_animes = carte.querySelector("h2").textContent;
+
+
+    boite_dialog.showModal();
+    boite_dialog.querySelector("h2").textContent = nom_animes
+    boite_dialog.querySelector("img").src = contenu[nom_animes]["img"]
+    boite_dialog.querySelector("img").alt = "photo du mangas : " + nom_animes
+    boite_dialog.querySelector("img").width = 150;
+    boite_dialog.querySelector(".resume").textContent = contenu[nom_animes]["resume"];
+
+
+});
+
+btn_fermer_dialog.addEventListener("click", () => {
+    boite_dialog.close();
+});
+
+main();
