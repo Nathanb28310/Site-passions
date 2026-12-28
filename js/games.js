@@ -13,6 +13,7 @@ async function main() {
         contenuDiv.innerHTML += `
             <article class="carte ${valeur["pastille"][1]}">
             <h2 class="nom-jeu">${nom}</h2>
+            <h3>${valeur.Plateforme} • ${valeur.Status}</h3>
             <img src="${valeur.img}" alt="photo du jeu : ${nom}" width = "200px">
             <span class="pastille">${valeur["pastille"][0]}</span>
             </article>`;  
@@ -21,6 +22,7 @@ async function main() {
             contenuDiv.innerHTML += `
             <article class="carte">
             <h2 class="nom-jeu">${nom}</h2>
+            <h3>${valeur.Plateforme} • ${valeur.Status}</h3>
             <img src="${valeur.img}" alt="photo du jeu : ${nom}" width = "200px">
             <p>Pas de note pour ce jeu</p>
             </article>`;  
@@ -29,6 +31,7 @@ async function main() {
             contenuDiv.innerHTML += `
             <article class="carte">
             <h2 class="nom-jeu">${nom}</h2>
+            <h3>${valeur.Plateforme} • ${valeur.Status}</h3>
             <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
             <p>${valeur.Note}/5 ⭐</p>
             </article>`;  
