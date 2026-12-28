@@ -196,5 +196,551 @@
     "Plateforme": "Wii U",
     "Note": 4.5,
     "img" : "./img/games/Game_&_Wario.jpg"
-}
-}
+},
+"Garry's Mod":{
+    "Status" : "En Cours",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Garry's_Mod.jpg"
+},    
+"Genshin Impact":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/Genshin_Impact.jpg"
+},
+"Go Vacation":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3.5,
+    "img" : "./img/games/Go_Vacation.jpg"
+},
+"Hades":{
+    "Status" : "Terminé",
+    "Plateforme": "PS5",
+    "Note": 3.5,
+    "img" : "./img/games/Hades.jpg"
+},     
+"Honkai: Star Rail":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/Honkai_Star_Rail.jpg"
+},
+"Jetpack Joyride":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "Note": null,
+    "img" : "./img/games/Jetpack_Joyride.jpg"
+},  
+"Jump Force":{
+    "Status" : "Terminé",
+    "Plateforme": "PS4",
+    "Note": 5,
+    "img" : "./img/games/Jump_Force.jpg"
+},    
+"Kirby Star Allies":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4.5,
+    "img" : "./img/games/Kirby_Star_Allies.jpg"
+},  
+"Knockout City":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Knockout_City.jpg"
+},  
+"League of Legends":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/LOL.jpg"
+}, 
+"The Legend of Zelda: Link's Awakening":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Zelda_Link's_Awakening.jpg"
+},                                                                                 
+"LEGO Dimensions":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 5,
+    "img" : "./img/games/Lego_Dimensions.jpg"
+}, 
+"Luigi's Mansion 3":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4.5,
+    "img" : "./img/games/Luigi's_Mansion_3.jpg"
+}, 
+"Luigi's Mansion: Dark Moon":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 4,
+    "img" : "./img/games/Luigi's_Mansion_Dark_Moon.jpg"
+},  
+"Mario Kart 7":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 4.5,
+    "img" : "./img/games/MK7.jpg"
+},
+"Mario Kart 8":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4,
+    "img" : "./img/games/MK8.jpg"
+},  
+"Mario Kart 8 Deluxe":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4.5,
+    "img" : "./img/games/MK8_Deluxe.jpg"
+},  
+"Mario Kart Live: Home Circuit":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 5,
+    "img" : "./img/games/Mario_Kart_Live.jpg"
+},  
+"Mario Party 10":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 3.5,
+    "img" : "./img/games/Mario_Party_10.jpg"
+}, 
+"Mario Party Superstars":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2.5,
+    "img" : "./img/games/Mario_Party_Superstars.jpg"
+},  
+"Marvel Rivals":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Marvel_Rivals.jpg"
+}, 
+"Metroid Dread":{
+    "Status" : "En Pause",
+    "Plateforme": "Nintendo Switch",
+    "Note": null,
+    "img" : "./img/games/Metroid_Dread.jpg"
+},    
+"Miitopia":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Miitopia.jpg"
+},  
+"MultiVersus":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/MultiVersus.jpg"
+},   
+"My Hero One's Justice 2":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/MHA_One's_Justice_2.jpg"
+}, 
+"My Hero Ultra Rumble":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/MHA_Ultra_Rumble.jpg"
+}, 
+"New Super Mario Bros. 2":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/New_Super_Mario_Bros_2.jpg"
+},    
+"New Super Mario Bros. U":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4,
+    "img" : "./img/games/New_Super_Mario_Bros_U.jpg"
+},   
+"New Super Mario Bros. U Deluxe":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/New_Super_Mario_Bros_U_Deluxe.jpg"
+}, 
+"Nier: Automata":{
+    "Status" : "En Pause",
+    "Plateforme": "Nintendo Switch",
+    "Note": null,
+    "img" : "./img/games/Nier_Automata.jpg"
+}, 
+"Nintendo Land":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4.5,
+    "img" : "./img/games/Nintendo_Land.jpg"
+},
+"Overwatch":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Overwatch.jpg"
+},
+"Pac-Man":{
+    "Status" : "Terminé",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/PacMan.jpg"
+},
+"Paladins":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3,
+    "img" : "./img/games/Paladins.jpg"
+}, 
+"Pokémon Bouclier":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Pokémon_Bouclier.jpg"
+},      
+"Pokémon Go":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "Note": 4,
+    "img" : "./img/games/Pokémon_Go.jpg"
+}, 
+"Pokémon Quest":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3,
+    "img" : "./img/games/Pokémon_Quest.jpg"
+}, 
+"Pokémon Soleil":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Pokémon_Soleil.jpg"
+},    
+"Pokémon Ultra Soleil":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Pokémon_Ultra_Soleil.jpg"
+},  
+"Pokémon Ultra Lune":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Pokémon_Ultra_Lune.jpg"
+},
+"Project: Playtime":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Project_Playtime.jpg"
+},  
+"Prototype":{
+    "Status" : "Abandonné",
+    "Plateforme": "PS3",
+    "Note": 4,
+    "img" : "./img/games/Prototype.jpg"
+}, 
+"Puyo Puyo Tetris":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Puyo_Puyo_Tetris.jpg"
+},                               
+"Qui Veut Gagner Des Millions":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2.5,
+    "img" : "./img/games/QVGDM.jpg"
+},   
+"Realm Royale Reforged":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3,
+    "img" : "./img/games/Realm_Royale.jpg"
+},   
+"Rocket League":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/Rocket_League.jpg"
+}, 
+"Rogue Company":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Rogue_Company.jpg"
+},    
+"Rumbleverse":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/Rumbleverse.jpg"
+},                 
+"The Seven Deadly Sins: Knights of Britannia":{
+    "Status" : "Terminé",
+    "Plateforme": "PS4",
+    "Note": 4,
+    "img" : "./img/games/7DS.jpg"
+}, 
+"Silver Palace":{
+    "Status" : "En Cours",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/Silver_Palace.jpg"
+},   
+"Snipperclips: Cut It Out, Together!":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 3,
+    "img" : "./img/games/Snipperclips.jpg"
+},
+"Spellbreak":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Spellbreak.jpg"
+}, 
+"Splitgate":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 5,
+    "img" : "./img/games/Splitgate.jpg"
+},      
+"Squad Busters":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "Note": 4,
+    "img" : "./img/games/Squad_Busters.jpg"
+},  
+"Super Mario 3D Land":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 4,
+    "img" : "./img/games/Mario_3D_Land.jpg"
+},    
+"Super Mario 3D World":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4,
+    "img" : "./img/games/Super_Mario_3D_World.jpg"
+}, 
+"Super Mario 3D World + Bowser's Fury":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 5,
+    "img" : "./img/games/Super_Mario_3D_World_Bowser's_Fury.jpg"
+},
+"Super Mario Bros.":{
+    "Status" : "Terminé",
+    "Plateforme": "NES",
+    "Note": 4,
+    "img" : "./img/games/Mario_Bros.jpg"
+}, 
+"Super Mario Bros. 35":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Super_Mario_Bros_35.jpg"
+}, 
+"Super Mario Maker":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4.5,
+    "img" : "./img/games/Mario_Maker.jpg"
+},  
+"Super Mario Maker 2":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4.5,
+    "img" : "./img/games/Mario_Maker_2.jpg"
+},  
+"Super Mario Odyssey":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 5,
+    "img" : "./img/games/Mario_Odyssey.jpg"
+},   
+"Super Mario Party":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2.5,
+    "img" : "./img/games/Super_Mario_Party.jpg"
+},  
+"Super Mario Party Jamboree":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 2.5,
+    "img" : "./img/games/Mario_Party_Jamboree.jpg"
+},  
+"Super Mario Party Jamboree: Nintendo Switch 2 Edition + Jamboree TV":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch 2",
+    "Note": 3,
+    "img" : "./img/games/Mario_Party_Jamboree_Switch_2.jpg"
+},    
+"Supermarket Together":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3,
+    "img" : "./img/games/Supermarket_Together.jpg"
+},   
+"Super Smash Bros. Ultimate":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 5,
+    "img" : "./img/games/SSBU.jpg"
+},    
+"Supreme Duelist Stickman":{
+    "Status" : "En Cours",
+    "Plateforme": "Mobile",
+    "Note": 4.5,
+    "img" : "./img/games/Supreme_Duelist_Stickman.jpg"
+},          
+"Sword Art Online: Fatal Bullet":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3,
+    "img" : "./img/games/SAO_Fatal_Bullet.jpg"
+},  
+"Tetris 99":{
+    "Status" : "Abandonné",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Tetris_99.jpg"
+}, 
+"Trove":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4.5,
+    "img" : "./img/games/Trove.jpg"
+}, 
+"Ultimate Custom Night":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3,
+    "img" : "./img/games/UCN.jpg"
+},
+"UpGun":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/UpGun.jpg"
+},    
+"Vader Immortal: A Star Wars VR Series":{
+    "Status" : "Terminé",
+    "Plateforme": "Meta Quest 2",
+    "Note": 4,
+    "img" : "./img/games/Vader_Immortal.jpg"
+},  
+"Valorant":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 5,
+    "img" : "./img/games/Valorant.jpg"
+},     
+"WarioWare: Get It Together!":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/WarioWare_Get_It_Together.jpg"
+},  
+"Wii Party U":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4,
+    "img" : "./img/games/Wii_Party_U.jpg"
+},  
+"Wii Sports":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii",
+    "Note": 5,
+    "img" : "./img/games/Wii_Sports.jpg"
+}, 
+"Yo-kai Watch":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch.jpg"
+},
+"Yo-kai Watch 2: Esprits Farceurs":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_2_Esprits_Farceurs.jpg"
+},  
+"Yo-kai Watch 2: Fantômes Bouffis":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_2_Fantômes_Bouffis.jpg"
+},   
+"Yo-kai Watch 2: Spectres Psychiques":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_2_Spectres_Psychiques.jpg"
+},  
+"Yo-kai Watch 3":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_3.jpg"
+}, 
+"Yo-kai Watch 4":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": null,
+    "img" : "./img/games/Yokai_Watch_4.jpg"
+},   
+"Yo-kai Watch Blasters: Peloton du Chat Rouge":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_Blasters_Chat_Rouge.jpg"
+}, 
+"Yo-kai Watch Blasters: Brigade du Lapin Lunaire":{
+    "Status" : "Terminé",
+    "Plateforme": "3DS",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_Blasters_Lapin_Lunaire.jpg"
+}, 
+"Yo-Kai Watch: Puni-Puni":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_Puni_Puni.jpg"
+},  
+"Yo-Kai Watch Wibble Wobble":{
+    "Status" : "Abandonné",
+    "Plateforme": "Mobile",
+    "Note": 5,
+    "img" : "./img/games/Yokai_Watch_Wibble_Wobble.jpg"
+},
+"Yoshi's Crafted World":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Yoshi's_Crafted_World.jpg"
+},   
+"Yu-Gi-Oh! Legacy of the Duelist":{
+    "Status" : "Terminé",
+    "Plateforme": "Nintendo Switch",
+    "Note": 4,
+    "img" : "./img/games/Yu_Gi_Oh.jpg"
+}, 
+"Zenless Zone Zero":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": null,
+    "img" : "./img/games/ZZZ.jpg"
+}                                                                              
+} 
