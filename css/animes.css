@@ -17,6 +17,7 @@ header{
     background-color: #40355c;
     border-radius: 5px;
     display: flex;
+    justify-content: center;
     align-items: center;
     position: sticky;
     top: 0;
@@ -27,7 +28,7 @@ header{
     display: flex;
     text-align: center;
     list-style: none;
-    justify-content: center;
+    padding-inline-start: 0;
     gap: 10px;
 }
 
