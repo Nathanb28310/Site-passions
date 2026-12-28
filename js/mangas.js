@@ -1,4 +1,8 @@
 let contenu = [];
+let nb_tomes = 0;
+let nb_tomes_totaux = 0;
+let nb_tomes_manquant = 0;
+let nb_series = 0;
 const mangas_grid = document.querySelector("#mangas");
 const boite_dialog = document.querySelector("#dialog");
 const btn_fermer_dialog = document.querySelector("#close-dialog");
@@ -29,8 +33,13 @@ async function main() {
             <span class="avancement-texte">${valeur["nb-tomes-possedes"]}/${valeur["nb-tomes-totaux"]} tome(s)</span></div>
             </article>`;  
         }
-        
+        nb_series += 1;
+        nb_tomes += valeur["nb-tomes-possedes"];
+        nb_tomes_totaux += valeur["nb-tomes-totaux"];
     }
+    nb_tomes_manquant = nb_tomes_totaux - nb_tomes;
+    const chiffres = document.querySelector("#chiffres-collection");
+    chiffres.textContent = `${nb_series} séries • ${nb_tomes} tomes • ${nb_tomes_manquant} manquants`
 }
 
 async function getdata_mangas() {

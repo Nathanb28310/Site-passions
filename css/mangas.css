@@ -25,7 +25,7 @@ body {
 }
 
 .carte,
-h1 {
+h1, #chiffres-collection  {
     border-radius: 15px;
     background-color: var(--white);
     margin: 20px;
@@ -100,7 +100,7 @@ img {
     margin: 0 auto;
 }
 
-h1 {
+h1, #chiffres-collection {
     display: block;
     width: fit-content;
     margin: 20px auto;
