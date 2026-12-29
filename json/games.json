@@ -77,6 +77,12 @@
     "Note": 4,
     "img" : "./img/games/Clash_Royale.jpg"
   },
+  "Counter-Strike 2":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 3.5,
+    "img" : "./img/games/CS2.jpg"
+  },
   "Cuphead & The Delicious Last Course":{
     "Status" : "Terminé",
     "Plateforme": "Nintendo Switch",
@@ -220,7 +226,13 @@
     "Plateforme": "PS5",
     "Note": 3.5,
     "img" : "./img/games/Hades.jpg"
-},     
+},   
+"Hollow Knight":{
+    "Status" : "En Cours",
+    "Plateforme": "PS4",
+    "Note": null,
+    "img" : "./img/games/Hollow_Knight.jpg"
+},  
 "Honkai: Star Rail":{
     "Status" : "Abandonné",
     "Plateforme": "PC",
@@ -238,6 +250,12 @@
     "Plateforme": "PS4",
     "Note": 5,
     "img" : "./img/games/Jump_Force.jpg"
+}, 
+"Kirby et le Pinceau Arc-en-ciel":{
+    "Status" : "Terminé",
+    "Plateforme": "Wii U",
+    "Note": 4.5,
+    "img" : "./img/games/Kirby_Pinceau.jpg"
 },    
 "Kirby Star Allies":{
     "Status" : "Terminé",
@@ -334,6 +352,12 @@
     "Plateforme": "3DS",
     "Note": 5,
     "img" : "./img/games/Miitopia.jpg"
+},  
+"Minecraft":{
+    "Status" : "Abandonné",
+    "Plateforme": "PC",
+    "Note": 4,
+    "img" : "./img/games/Minecraft.jpg"
 },  
 "MultiVersus":{
     "Status" : "Abandonné",
@@ -742,5 +766,5 @@
     "Plateforme": "PC",
     "Note": null,
     "img" : "./img/games/ZZZ.jpg"
-}                                                                              
+}                                                                         
 } 

@@ -16,6 +16,7 @@ async function main() {
             <h3>${valeur.Plateforme} • ${valeur.Status}</h3>
             <img src="${valeur.img}" alt="photo du jeu : ${nom}" width = "200px">
             <span class="pastille">${valeur["pastille"][0]}</span>
+            <p>${valeur.Note}/5 ⭐</p>
             </article>`;  
         }
         if (valeur["Note"] == null) {
@@ -34,7 +35,7 @@ async function main() {
             <h3>${valeur.Plateforme} • ${valeur.Status}</h3>
             <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
             <p>${valeur.Note}/5 ⭐</p>
-            </article>`;  
+            </article>`;
         }
         nb_jeu += 1;
     }
