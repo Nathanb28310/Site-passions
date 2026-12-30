@@ -16,6 +16,7 @@ async function main() {
         contenuDiv.innerHTML += `
             <article class="carte ${valeur["pastille"][1]}">
             <h2 class="nom-manga">${nom}</h2>
+            <h3>${valeur.lecture} • ${valeur.status}</h3>
             <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
             <span class="pastille">${valeur["pastille"][0]}</span>
             <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-tomes-possedes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-tomes-totaux"]}>
@@ -27,6 +28,7 @@ async function main() {
             contenuDiv.innerHTML += `
             <article class="carte">
             <h2 class="nom-manga">${nom}</h2>
+            <h3>${valeur.lecture} • ${valeur.status}</h3>
             <img src="${valeur.img}" alt="photo du mangas : ${nom}" width = "200px">
             <div class="avancement" role="progressbar" aria-valuenow=${valeur["nb-tomes-possedes"]} aria-valuemin="0" aria-valuemax=${valeur["nb-tomes-totaux"]}>
             <div class="avancement-barre" style="--actuel: ${valeur["nb-tomes-possedes"]}; --total: ${valeur["nb-tomes-totaux"]}"></div>
