@@ -178,12 +178,25 @@ h1::after {
 }
 
 dialog[open] {
+    position: relative fixed;
     display: flex;
-    flex-direction: column;
     gap: 15px;
     border-radius: 15px;
-
+    img{
+        object-fit: contain;
+    }
     h2 {
         text-align: center;
     }
+} 
+
+#close-dialog{
+    font-size: 20px;
+    border-radius : 999px;
+    color: var(--black);
+    background-color: var(--white);
+    position: absolute;
+    border: 1px solid vaSr(--black);
+    top: 5px;
+    right: 5px;
 }
