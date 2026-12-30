@@ -70,6 +70,7 @@ h1, #chiffres-collection{
 }
 
 .carte:hover {
+    cursor: pointer;
     transform: translateY(-8px);
     transition: all 0.2s ease;
     background-color: #ff0000;
