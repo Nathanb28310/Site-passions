@@ -41,6 +41,8 @@ async function main() {
     }
     const chiffres = document.querySelector("#chiffres-collection");
     chiffres.textContent = `${nb_jeu} jeux`;
+
+    statistiques();
 }
 
 async function getdata_games() {
@@ -71,5 +73,58 @@ games_grid.addEventListener("click", (event) => {
 btn_fermer_dialog.addEventListener("click", () => {
     boite_dialog.close();
 });
+
+function statistiques(){
+    let dico_plateforme = {}
+    let dico_status = {}
+    let dico_note = {}
+    for (const [nom, valeur] of Object.entries(contenu)) {
+            dico_plateforme[valeur.Plateforme] = (dico_plateforme[valeur.Plateforme]||0)+1;
+            dico_status[valeur.Status] = (dico_status[valeur.Status]||0)+1;
+            dico_note[valeur.Note] = (dico_note[valeur.Note]||0)+1;      
+    }
+
+    console.log(dico_plateforme, dico_status, dico_note);
+    new Chart(
+        document.getElementById("DiagrammePlateforme"),
+        {
+            type: 'doughnut',
+            data: {
+                labels: Object.keys(dico_plateforme),
+                datasets:[{
+                    data: Object.values(dico_plateforme),
+                    backgroundColor : [
+                    "#E60012", // 3DS
+                    "#8B5CF6", // Meta Quest 2
+                    "#22C55E", // Mobile
+                    "#9CA3AF", // NES
+                    "#991B1B", // Nintendo 3DS
+                    "#FF4554", // Nintendo Switch
+                    "#F97316", // Nintendo Switch 2
+                    "#007BFF", // PC
+                    "#6D28D9", // PS3
+                    "#003791", // PS4
+                    "#38BDF8", // PS5
+                    "#D1D5DB", // Wii
+                    "#00A7E7"  // Wii U
+                ]
+            }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                legend: {
+                    position: 'top',
+                },
+                title: {
+                    display: true,
+                    text: 'Diagramme des différentes plateformes'
+                }
+                }
+            },
+        },
+    );
+}
 
 main();

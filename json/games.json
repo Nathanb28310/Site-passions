@@ -301,7 +301,7 @@
 },  
 "Mario Kart 7":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 4.5,
     "img" : "./img/games/MK7.jpg"
 },
@@ -349,7 +349,7 @@
 },    
 "Miitopia":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Miitopia.jpg"
 },  
@@ -379,7 +379,7 @@
 }, 
 "New Super Mario Bros. 2":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/New_Super_Mario_Bros_2.jpg"
 },    
@@ -445,19 +445,19 @@
 }, 
 "Pokémon Soleil":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Pokémon_Soleil.jpg"
 },    
 "Pokémon Ultra Soleil":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Pokémon_Ultra_Soleil.jpg"
 },  
 "Pokémon Ultra Lune":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Pokémon_Ultra_Lune.jpg"
 },
@@ -547,7 +547,7 @@
 },  
 "Super Mario 3D Land":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 4,
     "img" : "./img/games/Mario_3D_Land.jpg"
 },    
@@ -691,31 +691,31 @@
 }, 
 "Yo-kai Watch":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch.jpg"
 },
 "Yo-kai Watch 2: Esprits Farceurs":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_2_Esprits_Farceurs.jpg"
 },  
 "Yo-kai Watch 2: Fantômes Bouffis":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_2_Fantômes_Bouffis.jpg"
 },   
 "Yo-kai Watch 2: Spectres Psychiques":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_2_Spectres_Psychiques.jpg"
 },  
 "Yo-kai Watch 3":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_3.jpg"
 }, 
@@ -727,13 +727,13 @@
 },   
 "Yo-kai Watch Blasters: Peloton du Chat Rouge":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_Blasters_Chat_Rouge.jpg"
 }, 
 "Yo-kai Watch Blasters: Brigade du Lapin Lunaire":{
     "Status" : "Terminé",
-    "Plateforme": "3DS",
+    "Plateforme": "Nintendo 3DS",
     "Note": 5,
     "img" : "./img/games/Yokai_Watch_Blasters_Lapin_Lunaire.jpg"
 }, 
