@@ -7,6 +7,7 @@ const btn_fermer_dialog = document.querySelector("#close-dialog");
 async function main() {
     contenu = await getdata_games();
     const contenuDiv = document.querySelector("#games");
+    let note = 0;
 
     for (const [nom, valeur] of Object.entries(contenu)) {
         if ("pastille" in valeur) {
@@ -38,9 +39,11 @@ async function main() {
             </article>`;
         }
         nb_jeu += 1;
+        note += valeur.Note
     }
+    const moyenne = (note/nb_jeu).toFixed(2);
     const chiffres = document.querySelector("#chiffres-collection");
-    chiffres.textContent = `${nb_jeu} jeux`;
+    chiffres.textContent = `${nb_jeu} jeux • Moyenne des notes : ${moyenne}/5 ⭐`;
 
     statistiques();
 }
@@ -77,14 +80,10 @@ btn_fermer_dialog.addEventListener("click", () => {
 function statistiques(){
     let dico_plateforme = {}
     let dico_status = {}
-    let dico_note = {}
     for (const [nom, valeur] of Object.entries(contenu)) {
             dico_plateforme[valeur.Plateforme] = (dico_plateforme[valeur.Plateforme]||0)+1;
             dico_status[valeur.Status] = (dico_status[valeur.Status]||0)+1;
-            dico_note[valeur.Note] = (dico_note[valeur.Note]||0)+1;      
     }
-
-    console.log(dico_plateforme, dico_status, dico_note);
     new Chart(
         document.getElementById("DiagrammePlateforme"),
         {
