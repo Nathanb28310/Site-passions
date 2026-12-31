@@ -125,6 +125,38 @@ function statistiques(){
             },
         },
     );
+
+    new Chart(
+        document.getElementById("DiagrammeStatus"),
+        {
+            type: 'doughnut',
+            data: {
+                labels: Object.keys(dico_status),
+                datasets:[{
+                    data: Object.values(dico_status),
+                    backgroundColor : [
+                    "#22C55E", // Terminé
+                    "#007BFF", // En cours
+                    "#E60012", // Abandonné
+                    "#9CA3AF", // En Pause
+                ]
+            }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                legend: {
+                    position: 'top',
+                },
+                title: {
+                    display: true,
+                    text: 'Diagramme des différents status'
+                }
+                }
+            },
+        },
+    );
 }
 
 main();

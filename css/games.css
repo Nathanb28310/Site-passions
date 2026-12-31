@@ -189,8 +189,15 @@ dialog[open] {
     }
 }
 
+.diagrammes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
 .diagramme{
-    margin: 0 auto;
     width: 400px;
     height: 400px;
 }
+
