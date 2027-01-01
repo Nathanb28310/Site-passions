@@ -3,4 +3,8 @@
 header{
     flex-direction: column;
 }
+
+.diagrammes{
+    flex-direction: column;
+}
 }
