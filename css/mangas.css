@@ -201,3 +201,13 @@ dialog[open] {
     top: 5px;
     right: 5px;
 }
+
+.diagrammes{
+    display: flex;
+    align-items: center;
+}
+
+.diagramme{
+    width: 400px;
+    height: 400px;
+}

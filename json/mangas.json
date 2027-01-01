@@ -1,6 +1,6 @@
 {
   "Arrête de me Chauffer, Nagatoro": {
-    "maison-edition" : "Noeve Grafx",
+    "maison_edition" : "Noeve Grafx",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 20,
     "lecture": "En cours de lecture (tome 3)",
@@ -9,7 +9,7 @@
     "img": "./img/mangas/Nagatoro.jpg"
   },
   "Berserk": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 6,
     "nb-tomes-totaux": 43,
     "lecture": "En cours de lecture (tome 7)",
@@ -18,7 +18,7 @@
     "img": "./img/mangas/Berserk.jpg"
   },
   "Blue Lock": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 36,
     "nb-tomes-totaux": 36,
     "lecture": "En cours de lecture (tome 34)",
@@ -27,7 +27,7 @@
     "img": "./img/mangas/Blue_Lock.jpg"
   },
   "Boruto : Naruto Next Generations": {
-    "maison-edition" : "Kana",
+    "maison_edition" : "Kana",
     "nb-tomes-possedes": 12,
     "nb-tomes-totaux": 20,
     "lecture": "Pas lu",
@@ -36,7 +36,7 @@
     "img": "./img/mangas/Boruto.jpg"
   },
   "Bug Ego": {
-    "maison-edition" : "Kazé/Crunchyroll",
+    "maison_edition" : "Kazé/Crunchyroll",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -45,7 +45,7 @@
     "img": "./img/mangas/Bug_Ego.jpg"
   },
   "Centuria": {
-    "maison-edition" : "Kurokawa",
+    "maison_edition" : "Kurokawa",
     "nb-tomes-possedes": 5,
     "nb-tomes-totaux": 5,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -54,7 +54,7 @@
     "img": "./img/mangas/Centuria.jpg"
   },
   "Chainsaw Man": {
-    "maison-edition" : "Kazé/Crunchyroll",
+    "maison_edition" : "Kazé/Crunchyroll",
     "nb-tomes-possedes": 23,
     "nb-tomes-totaux": 23,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -63,7 +63,7 @@
     "img": "./img/mangas/Chainsaw_Man.jpg"
   },
   "Dandadan": {
-    "maison-edition" : "Kazé/Crunchyroll",
+    "maison_edition" : "Kazé/Crunchyroll",
     "nb-tomes-possedes": 22,
     "nb-tomes-totaux": 24,
     "lecture": "En cours de lecture (tome 11)",
@@ -72,7 +72,7 @@
     "img": "./img/mangas/Dandadan.jpg"
   },
   "Dark Souls Redemption": {
-    "maison-edition" : "Mana Books",
+    "maison_edition" : "Mana Books",
     "nb-tomes-possedes": 3,
     "nb-tomes-totaux": 3,
     "lecture": "À Commencer",
@@ -81,7 +81,7 @@
     "img": "./img/mangas/Dark_Souls.jpg"
   },
   "Deadpool Samurai": {
-    "maison-edition" : "Panini",
+    "maison_edition" : "Panini",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu",
@@ -90,7 +90,7 @@
     "img": "./img/mangas/Deadpool.jpg"
   },
   "Deadpool Samurai - Saison 2": {
-    "maison-edition" : "Panini",
+    "maison_edition" : "Panini",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -99,7 +99,7 @@
     "img": "./img/mangas/Deadpool2.jpg"
   },
   "Death Note Short Stories": {
-    "maison-edition" : "Kana",
+    "maison_edition" : "Kana",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -108,7 +108,7 @@
     "img": "./img/mangas/Death_Note_Short_Stories.jpg"
   },
   "Demon Slayer": {
-    "maison-edition" : "Panini",
+    "maison_edition" : "Panini",
     "nb-tomes-possedes": 23,
     "nb-tomes-totaux": 23,
     "lecture": "Lu",
@@ -118,7 +118,7 @@
     "pastille" : ["Top 2", "top2"]
   },
   "Demon Slayer - School Days": {
-    "maison-edition" : "Panini",
+    "maison_edition" : "Panini",
     "nb-tomes-possedes": 6,
     "nb-tomes-totaux": 6,
     "lecture": "Lu",
@@ -127,7 +127,7 @@
     "img": "./img/mangas/Demon_Slayer_School.jpg"
   },
   "Demon Slayer : Spin-off": {
-    "maison-edition" : "Panini",
+    "maison_edition" : "Panini",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -136,7 +136,7 @@
     "img": "./img/mangas/Demon_Slayer_Spin_Off.jpg"
   },
   "Dragon Ball": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 3,
     "nb-tomes-totaux": 42,
     "lecture": "En cours de lecture (tome 4)",
@@ -145,7 +145,7 @@
     "img": "./img/mangas/Dragon_Ball.jpg"
   },
   "Entre nos mains": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -154,7 +154,7 @@
     "img": "./img/mangas/Entre_nos_mains.png"
   },
   "Fabula Fantasia": {
-    "maison-edition" : "Ankama",
+    "maison_edition" : "Ankama",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -163,7 +163,7 @@
     "img": "./img/mangas/Fabula_Fantasia.jpg"
   },
   "Four Knight of The Apocalypse": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 22,
     "nb-tomes-totaux": 22,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -173,7 +173,7 @@
     "pastille" : ["Premier manga !", "premier-manga"]
   },
   "Gachiakuta": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 18,
     "nb-tomes-totaux": 18,
     "lecture": "En cours de lecture (tome 18)",
@@ -183,7 +183,7 @@
     "pastille" : ["Top 1", "top1"]
   },
   "Instinct": {
-    "maison-edition" : "Michel Lafon",
+    "maison_edition" : "Michel Lafon",
     "nb-tomes-possedes": 3,
     "nb-tomes-totaux": 3,
     "lecture": "En cours de lecture (tome 3)",
@@ -192,7 +192,7 @@
     "img": "./img/mangas/Instinct.jpg"
   },
   "Jujutsu Kaisen": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 30,
     "nb-tomes-totaux": 30,
     "lecture": "Lu",
@@ -201,7 +201,7 @@
     "img": "./img/mangas/JJK.jpg"
   },
   "Jujutsu Kaisen - L'école d'exorcisme de Tokyo": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -210,7 +210,7 @@
     "img": "./img/mangas/JJK_0.jpg"
   },
   "Jujutsu Kaisen Modulo": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -219,7 +219,7 @@
     "img": "./img/mangas/JJK_Modulo.jpg"
   },
   "Kagurabachi": { 
-    "maison-edition" : "Kana",
+    "maison_edition" : "Kana",
     "nb-tomes-possedes": 11,
     "nb-tomes-totaux": 11,
     "lecture": "En cours de lecture (tome 11)",
@@ -228,7 +228,7 @@
     "img": "./img/mangas/Kagurabachi.jpg"
   },
   "Kaiju n°8": {
-    "maison-edition" : "Kazé/Crunchyroll",
+    "maison_edition" : "Kazé/Crunchyroll",
     "nb-tomes-possedes": 16,
     "nb-tomes-totaux": 16,
     "lecture": "Lu",
@@ -237,7 +237,7 @@
     "img": "./img/mangas/Kaiju_8.jpg"
   },
   "Kindergarten Wars": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 16,
     "nb-tomes-totaux": 16,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -246,7 +246,7 @@
     "img": "./img/mangas/Kindergarten_Wars.jpg"
   },
   "L'Attaque des Titans": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 34,
     "nb-tomes-totaux": 34,
     "lecture": "Lu",
@@ -255,7 +255,7 @@
     "img": "./img/mangas/SNK.jpg"
   },
   "L'Attaque des Titans - Lost Girls": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu",
@@ -264,7 +264,7 @@
     "img": "./img/mangas/SNK_Girls.jpg"
   },
   "L'Attaque des Titans : Birth of Livaï": { 
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu",
@@ -273,7 +273,7 @@
     "img": "./img/mangas/SNK_Livai.jpg"
   },
   "Level Up Disaster - Divine Power": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 5,
     "nb-tomes-totaux": 5,
     "lecture": "Lu",
@@ -282,7 +282,7 @@
     "img": "./img/mangas/Level_Up_Disaster.jpg"
   },
   "Love Agency": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 4,
     "nb-tomes-totaux": 4,
     "lecture": "Lu",
@@ -291,7 +291,7 @@
     "img": "./img/mangas/Love_Agency.jpg"
   },
   "Moi quand je me réincarne en Slime": {
-    "maison-edition" : "Kurokawa",
+    "maison_edition" : "Kurokawa",
     "nb-tomes-possedes": 7,
     "nb-tomes-totaux": 31,
     "lecture": "En cours de lecture (tome 8)",
@@ -300,7 +300,7 @@
     "img": "./img/mangas/Slime.jpg"
   },
   "My Hero Academia": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 42,
     "nb-tomes-totaux": 42,
     "lecture": "Lu",
@@ -309,7 +309,7 @@
     "img": "./img/mangas/MHA.jpg"
   },
   "Naruto": {
-    "maison-edition" : "Kana",
+    "maison_edition" : "Kana",
     "nb-tomes-possedes": 15,
     "nb-tomes-totaux": 72,
     "lecture": "En cours de lecture (tome 15)",
@@ -318,7 +318,7 @@
     "img": "./img/mangas/Naruto.jpg"
   },
   "One Piece": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 59,
     "nb-tomes-totaux": 114,
     "lecture": "En cours de lecture (tome 54)",
@@ -327,7 +327,7 @@
     "img": "./img/mangas/One_Piece.jpg"
   },
   "One Piece Episode A": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu",
@@ -336,7 +336,7 @@
     "img": "./img/mangas/One_Piece_A.jpg"
   },
   "Platinum End": {
-    "maison-edition" : "Kazé/Crunchyroll",
+    "maison_edition" : "Kazé/Crunchyroll",
     "nb-tomes-possedes": 14,
     "nb-tomes-totaux": 14,
     "lecture": "Lu",
@@ -345,7 +345,7 @@
     "img": "./img/mangas/Platinum_End.jpg"
   },
   "Radiant": {
-    "maison-edition" : "Ankama",
+    "maison_edition" : "Ankama",
     "nb-tomes-possedes": 20,
     "nb-tomes-totaux": 20,
     "lecture": "En cours de lecture (tome 20)",
@@ -354,7 +354,7 @@
     "img": "./img/mangas/Radiant.jpg"
   },
   "Radiant Cyfandir Chronicles": {
-    "maison-edition" : "Ankama",
+    "maison_edition" : "Ankama",
     "nb-tomes-possedes": 2,
     "nb-tomes-totaux": 2,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -363,7 +363,7 @@
     "img": "./img/mangas/Radiant_Cyfandir.jpg"
   },
   "Sakamoto Days": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 10,
     "nb-tomes-totaux": 23,
     "lecture": "En cours de lecture (tome 6)",
@@ -372,7 +372,7 @@
     "img": "./img/mangas/Sakamoto_Days.jpg"
   },
   "Sanji's Food Wars": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -381,7 +381,7 @@
     "img": "./img/mangas/Sanji.jpg"
   },
   "Solo Leveling (Manhwa)": {
-    "maison-edition" : "Kbooks",
+    "maison_edition" : "Kbooks",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 23,
     "lecture": "En cours de lecture (tome 2)",
@@ -390,7 +390,7 @@
     "img": "./img/mangas/Solo_Leveling_manhwa.jpg"
   },
   "Solo Leveling (Roman)": {
-    "maison-edition" : "Kbooks",
+    "maison_edition" : "Kbooks",
     "nb-tomes-possedes": 3,
     "nb-tomes-totaux": 5,
     "lecture": "En cours de lecture (tome 2)",
@@ -399,7 +399,7 @@
     "img": "./img/mangas/Solo_Leveling_roman.jpg"
   },
   "Spy x Family": {
-    "maison-edition" : "Kurokawa",
+    "maison_edition" : "Kurokawa",
     "nb-tomes-possedes": 17,
     "nb-tomes-totaux": 17,
     "lecture": "En cours de lecture (tome 17)",
@@ -408,7 +408,7 @@
     "img": "./img/mangas/Spy_Family.jpg"
   },
   "Spy x Family : Portrait de Famille": {
-    "maison-edition" : "Kurokawa",
+    "maison_edition" : "Kurokawa",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu",
@@ -417,7 +417,7 @@
     "img": "./img/mangas/Spy_Family_roman.jpg"
   },
   "Supernova": {
-    "maison-edition" : "Kana",
+    "maison_edition" : "Kana",
     "nb-tomes-possedes": 1,
     "nb-tomes-totaux": 1,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -426,7 +426,7 @@
     "img": "./img/mangas/Supernova.jpg"
   },
   "Tatari": {
-    "maison-edition" : "Glénat",
+    "maison_edition" : "Glénat",
     "nb-tomes-possedes": 9,
     "nb-tomes-totaux": 9,
     "lecture": "Lu",
@@ -436,7 +436,7 @@
     "pastille" : ["Belle découverte !", "belle-decouverte"]
   },
   "Versus": {
-    "maison-edition" : "Pika",
+    "maison_edition" : "Pika",
     "nb-tomes-possedes": 7,
     "nb-tomes-totaux": 7,
     "lecture": "Lu (en attente des prochains tomes)",
@@ -445,7 +445,7 @@
     "img": "./img/mangas/Versus.jpg"
   },
   "Vigilant : My Hero Academia Illegals": {
-    "maison-edition" : "Ki-oon",
+    "maison_edition" : "Ki-oon",
     "nb-tomes-possedes": 15,
     "nb-tomes-totaux": 15,
     "lecture": "Lu",
